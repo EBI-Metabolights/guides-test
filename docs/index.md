@@ -6,7 +6,7 @@
 
 **Before Submission:**
 
-- [X] Create MetaboLights user [account](MetaboLights_account.md#create-account) (If you do not have one).
+- [X] Create MetaboLights user [account](MetaboLights_account.md#new-user-registration) (If you do not have one).
 
 - [X] Make ready study supplementary, derived, and raw data. ie. ***spectral files*** produced by the analytical instrument and/or an open source version. Please see  [accepted file formats](Files.md#raw-data).
 
@@ -253,7 +253,7 @@ Submitters are the study creators and editors, they have access and edit rights 
 
 Study Contacts are named contributors (as for a manuscript) but will not automatically have edit rights or private access to the study.
 
-The submitter can provide access & edit rights to collaborators provided they have a MetaboLights account by adding first as an author and then choosing [Make submitter](Submission_Guide.md#authors).
+The submitter can provide access & edit rights to collaborators provided they have a MetaboLights account by adding first as an author and then choosing [Make submitter](Submission_Guide.md#study-access-for-authors).
 
 A Submitter can only create or currently have a maximum of 2 studies in the Submission stage. If you need to create more studies then contact the MetaboLights team through the support email: metabolights-help@ebi.ac.uk.
 
